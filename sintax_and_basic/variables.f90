@@ -16,7 +16,7 @@ program variables
 
         idade = 21                          ! pode mudar o valor
 
-        print *, trim(nome), " tem", idade, "anos"
+        print *, trim(nome), " tem", idade, "anos" ! trim tira espaço em branco
         print *, estudando                  ! T
 
 end program variables
