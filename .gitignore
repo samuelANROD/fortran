@@ -1,0 +1,61 @@
+
+# Fortran compiled files
+*.o
+*.obj
+*.mod
+*.smod
+*.smod0
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+
+# Executables
+a.out
+*.out
+
+# Build directories
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Fortran compiler generated files
+*.gcda
+*.gcno
+*.gcov
+
+# Debugging
+*.dSYM/
+core
+core.*
+
+# IDE - VSCodium / VSCode
+.vscode/
+*.code-workspace
+
+# IDE - JetBrains
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.*
+
+# Python (if auxiliary scripts are added)
+__pycache__/
+*.py[cod]
